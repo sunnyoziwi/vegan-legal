@@ -118,5 +118,26 @@
   "attempts": 1,
   "result": "error: {\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202610291307078C072FF7E7C6B11D0A6F\"}",
   "sentAt": "2026-10-29T05:07:07.696Z"
+ },
+ {
+  "folder": "2026-12-11_0825_seared-tofu-with-chili-crisp_vi",
+  "lang": "vi",
+  "runId": "1",
+  "retry": true,
+  "status": "queued",
+  "due": 1796963313208,
+  "dueLocal": "2026-12-11 11:28 giờ VN (gửi bù)",
+  "queuedAt": 1796952513485,
+  "title": "Biến đậu phụ thành món ăn vàng giòn hấp dẫn với sốt ớt cay thơm.",
+  "captionText": "Biến những nguyên liệu đơn giản thành món ăn ngon miệng với công thức đậu phụ áp chảo sốt ớt từ sách Mindful Cooking của Eric Ripert.\n\n#anchay #monchay #dauthu #amthucthucvat #nauan\n\nNguồn: plantbasednews.org\n\nẢnh: not not phil / Wikimedia Commons (CC BY-SA 2.0); Zheng Zhou / Wikimedia Commons (CC BY-SA 4.0); Kari Sullivan from Austin, TX / Wikimedia Commons (CC BY 2.0)",
+  "photos": [
+   "https://sunnyoziwi.github.io/vegan-legal/p/2026-12-11_0825_seared-tofu-with-chili-crisp_vi/01.jpg",
+   "https://sunnyoziwi.github.io/vegan-legal/p/2026-12-11_0825_seared-tofu-with-chili-crisp_vi/02.jpg",
+   "https://sunnyoziwi.github.io/vegan-legal/p/2026-12-11_0825_seared-tofu-with-chili-crisp_vi/03.jpg",
+   "https://sunnyoziwi.github.io/vegan-legal/p/2026-12-11_0825_seared-tofu-with-chili-crisp_vi/04.jpg",
+   "https://sunnyoziwi.github.io/vegan-legal/p/2026-12-11_0825_seared-tofu-with-chili-crisp_vi/05.jpg"
+  ],
+  "attempts": 1,
+  "result": "error: FAILED photo_pull_failed"
  }
 ]
